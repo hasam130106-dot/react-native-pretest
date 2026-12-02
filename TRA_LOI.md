@@ -18,6 +18,7 @@ Kết quả: Hiển thị nội dung đã lưu hoặc chưa lưu nội dung khi 
 ### 1.2. Các state và vai trò
 
 State 1: Lưu nội dung đang nhập. Ban đầu là chuỗi rỗng
+
 State 2: Lưu nội dung đã lưu để hiển thị. Ban đầu là chưa lưu nội dung
 
 ### 1.3. Luồng nhập / Lưu / Xóa
@@ -124,7 +125,7 @@ Nội dung đã lưu:
 
 **Hành động:**
 
-hấn nút Xóa
+Ấn nút Xóa
 
 **Kết quả mong đợi:**
 
