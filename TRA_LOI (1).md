@@ -18,6 +18,7 @@ Kết quả giao diện: Hiển thị nội dung đã lưu sau khi loại bỏ k
 ### 1.2. Các state và vai trò
 
 State 1: quản lý nội dung đang được người dùng nhập vào ô textInput. Giá trị ban đầu là chuỗi rỗng
+
 State 2: quản lý nội dung đã lưu để hiển thị ở vùng kết quả. Giá trị ban đầu là chưa lưu nội dung
 
 ### 1.3. Luồng nhập / Lưu / Xóa
