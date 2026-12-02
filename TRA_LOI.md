@@ -32,6 +32,7 @@ State 2: Lưu nội dung đã lưu để hiển thị. Ban đầu là chưa lưu
 ### 1.4. Đầu vào không hợp lệ và cách xử lý
 
 Tình huống: Người dùng nhấn Lưu khi ô nhập trống
+
 Cách xử lý: Kiểm tra dữ liệu, nếu trống thì không lưu và giữ kết quả cũ
 
 ## PHẦN 2 — LẬP TRÌNH (35 ĐIỂM)
