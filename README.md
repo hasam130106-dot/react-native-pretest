@@ -57,6 +57,7 @@ GhiNhoNhanh/
     └── ket-qua.png
 ```
 Link expo: https://snack.expo.dev/@sam79vs/baikt45p
+
 7. Kết luận
 
 Ứng dụng giúp thực hành cách sử dụng State, xử lý sự kiện và cập nhật giao diện trong React Native.
