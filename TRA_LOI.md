@@ -23,9 +23,9 @@ State 2: Lưu nội dung đã lưu để hiển thị. Ban đầu là chưa lưu
 
 ### 1.3. Luồng nhập / Lưu / Xóa
 
-Nhập: Nội dung được lưu vào ô nhập liệu
-Nhấn lưu: Nếu có nội dung thì hiển thị nội dung đã nhập
-Nhấn xóa: Xóa nội dung và đưa kết quả về trạng thái ban đầu
+-Nhập: Nội dung được lưu vào ô nhập liệu
+-Nhấn lưu: Nếu có nội dung thì hiển thị nội dung đã nhập
+-Nhấn xóa: Xóa nội dung và đưa kết quả về trạng thái ban đầu
 
 ### 1.4. Đầu vào không hợp lệ và cách xử lý
 
